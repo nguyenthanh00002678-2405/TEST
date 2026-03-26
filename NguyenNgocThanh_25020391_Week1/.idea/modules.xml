@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/NguyenNgocThanh_25020391_Week1.iml" filepath="$PROJECT_DIR$/.idea/NguyenNgocThanh_25020391_Week1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai01/bai01.iml" filepath="$PROJECT_DIR$/bai01/bai01.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai04/bai04.iml" filepath="$PROJECT_DIR$/bai04/bai04.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai05/bai05.iml" filepath="$PROJECT_DIR$/bai05/bai05.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai07/bai07.iml" filepath="$PROJECT_DIR$/bai07/bai07.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai08/bai08.iml" filepath="$PROJECT_DIR$/bai08/bai08.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai09/bai09.iml" filepath="$PROJECT_DIR$/bai09/bai09.iml" />
+      <module fileurl="file://$PROJECT_DIR$/bai10/bai10.iml" filepath="$PROJECT_DIR$/bai10/bai10.iml" />
+    </modules>
+  </component>
+</project>
